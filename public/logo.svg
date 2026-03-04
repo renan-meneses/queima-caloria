@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Calorie Tracker Logo">
+  <defs>
+    <linearGradient id="gradFlame" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fb7185"></stop>
+      <stop offset="0.5" stop-color="#f97316"></stop>
+      <stop offset="1" stop-color="#facc15"></stop>
+    </linearGradient>
+    <linearGradient id="gradBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0f172a"></stop>
+      <stop offset="1" stop-color="#334155"></stop>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#000" flood-opacity="0.22"></feDropShadow>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect x="32" y="32" width="448" height="448" rx="96" fill="#0b1220"></rect>
+  <rect x="48" y="48" width="416" height="416" rx="84" fill="#0f172a"></rect>
+
+  <!-- Dumbbell -->
+  <g filter="url(#shadow)">
+    <!-- Bar -->
+    <rect x="132" y="278" width="248" height="28" rx="14" fill="url(#gradBar)"></rect>
+    <!-- Left plates -->
+    <rect x="96" y="258" width="44" height="68" rx="18" fill="#475569"></rect>
+    <rect x="76" y="266" width="28" height="52" rx="14" fill="#64748b"></rect>
+    <!-- Right plates -->
+    <rect x="372" y="258" width="44" height="68" rx="18" fill="#475569"></rect>
+    <rect x="408" y="266" width="28" height="52" rx="14" fill="#64748b"></rect>
+  </g>
+
+  <!-- Flame -->
+  <g filter="url(#shadow)">
+    <!-- Outer flame -->
+    <path d="M256 102
+         C228 150, 308 164, 284 216
+         C270 246, 240 250, 240 288
+         C240 334, 278 356, 256 392
+         C330 366, 364 314, 364 258
+         C364 178, 300 152, 320 112
+         C288 120, 276 106, 256 102 Z" fill="url(#gradFlame)" opacity="0.95"></path>
+    <!-- Inner flame -->
+    <path d="M256 166
+         C242 190, 286 204, 268 232
+         C258 248, 248 258, 252 282
+         C260 330, 302 330, 296 360
+         C330 338, 344 304, 344 268
+         C344 222, 304 206, 314 178
+         C294 184, 280 174, 256 166 Z" fill="#fde68a" opacity="0.95"></path>
+    <!-- Core -->
+    <path d="M256 228
+         C248 244, 270 252, 262 266
+         C256 276, 252 284, 254 296
+         C258 322, 280 324, 278 344
+         C298 332, 306 312, 306 292
+         C306 266, 288 258, 292 240
+         C282 244, 272 238, 256 228 Z" fill="#ffffff" opacity="0.9"></path>
+  </g>
+
+  <!-- Accent ring -->
+  <circle cx="256" cy="256" r="168" fill="none" stroke="#22c55e" stroke-opacity="0.22" stroke-width="14"></circle>
+  <circle cx="256" cy="256" r="192" fill="none" stroke="#60a5fa" stroke-opacity="0.12" stroke-width="10"></circle>
+
+  <!-- Small dots -->
+  <circle cx="120" cy="140" r="6" fill="#38bdf8" opacity="0.8"></circle>
+  <circle cx="388" cy="120" r="5" fill="#22c55e" opacity="0.75"></circle>
+  <circle cx="410" cy="400" r="6" fill="#f97316" opacity="0.75"></circle>
+</svg>
